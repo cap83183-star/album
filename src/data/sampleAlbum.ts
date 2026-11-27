@@ -1,4 +1,7 @@
 import { AlbumConfig, AlbumPhoto } from '../types/album';
+import sampleMorningCafe from '../assets/images/sample_morning_cafe_1795738775528.jpg';
+import sampleCoastalWalk from '../assets/images/sample_coastal_walk_1795738775601.jpg';
+import sampleBotanicalStudio from '../assets/images/sample_botanical_studio_1795738775784.jpg';
 
 export function getTodayKoreanDate(): string {
   return new Date().toLocaleDateString('ko-KR', {
@@ -40,7 +43,7 @@ export const DEFAULT_ALBUM_CONFIG: AlbumConfig = {
 export const SAMPLE_PHOTOS: AlbumPhoto[] = [
   {
     id: 'sample-1',
-    src: '/src/assets/images/sample_morning_cafe_1795738775528.jpg',
+    src: sampleMorningCafe,
     fileName: 'morning_window.jpg',
     title: '창가의 첫 커피',
     description:
@@ -49,7 +52,7 @@ export const SAMPLE_PHOTOS: AlbumPhoto[] = [
   },
   {
     id: 'sample-2',
-    src: '/src/assets/images/sample_coastal_walk_1795738775601.jpg',
+    src: sampleCoastalWalk,
     fileName: 'coastal_dusk.jpg',
     title: '해안 돌길을 따라',
     description:
@@ -58,7 +61,7 @@ export const SAMPLE_PHOTOS: AlbumPhoto[] = [
   },
   {
     id: 'sample-3',
-    src: '/src/assets/images/sample_botanical_studio_1795738775784.jpg',
+    src: sampleBotanicalStudio,
     fileName: 'botanical_table.jpg',
     title: '작업실의 정물',
     description:

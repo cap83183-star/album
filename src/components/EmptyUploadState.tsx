@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ImagePlus, Images, ArrowRight } from 'lucide-react';
+import sampleMorningCafe from '../assets/images/sample_morning_cafe_1795738775528.jpg';
 
 interface EmptyUploadStateProps {
   onFilesSelected: (files: FileList | File[]) => void;
@@ -121,7 +122,7 @@ export const EmptyUploadState: React.FC<EmptyUploadStateProps> = ({
             <div className="aspect-[4/3] w-full bg-[#F7F7F5] border border-[#E4E4E1] rounded-lg overflow-hidden flex items-center justify-center">
               {!previewImgError ? (
                 <img
-                  src="/src/assets/images/sample_morning_cafe_1795738775528.jpg"
+                  src={sampleMorningCafe}
                   alt="햇살이 비치는 창가 테이블 위의 커피와 노트"
                   referrerPolicy="no-referrer"
                   onError={() => setPreviewImgError(true)}
