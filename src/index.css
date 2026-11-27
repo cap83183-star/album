@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", "Noto Serif KR", Georgia, serif;
+  --font-handwriting: "Gaegu", "Noto Sans KR", cursive;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  .font-album-gothic {
+    font-family: var(--font-sans);
+  }
+
+  .font-album-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-album-handwriting {
+    font-family: var(--font-handwriting);
+  }
+}
+
+/* Subtle custom scrollbar for thumbnail filmstrip */
+.album-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.album-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.album-scroll::-webkit-scrollbar-thumb {
+  background: #d4d4cf;
+  border-radius: 9999px;
+}
+
+.album-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a2;
+}
